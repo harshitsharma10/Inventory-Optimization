@@ -1,0 +1,8 @@
+{
+  "urgent_reorder_multiplier": 1.0,
+  "reorder_soon_check": "reorder_level",
+  "overstock_multiplier": 3.0,
+  "high_lead_time_threshold_days": 14,
+  "high_lead_time_stock_multiplier": 1.5,
+  "seasonal_escalation": true
+}

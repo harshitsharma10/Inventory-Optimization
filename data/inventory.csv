@@ -1,0 +1,36 @@
+product_id,product_name,category,current_stock,avg_daily_sales,lead_time_days,safety_stock,reorder_level,seasonality_flag
+SKU001,Basic T-Shirt,Apparel,0,12.5,7,20,50,Normal
+SKU002,Premium Denim,Apparel,0,5.2,14,10,30,Normal
+SKU003,Winter Jacket,Apparel,5,3.0,21,15,40,High
+SKU004,Summer Dress,Apparel,4,4.5,10,8,25,High
+SKU005,Running Shoes,Apparel,200,2.0,14,10,25,Normal
+SKU006,Formal Pants,Apparel,150,1.5,10,5,15,Normal
+SKU007,Organic Apples,Grocery,100,50.0,2,20,80,Normal
+SKU008,Whole Milk,Grocery,80,40.0,1,10,30,Normal
+SKU009,Cheddar Cheese,Grocery,45,15.0,4,10,40,Normal
+SKU010,Ground Coffee,Grocery,25,8.0,7,10,30,Normal
+SKU011,Canned Soup,Grocery,500,12.0,10,20,80,Normal
+SKU012,Pasta,Grocery,450,10.0,5,15,40,Normal
+SKU013,Noise Cancelling Headphones,Electronics,12,2.5,30,5,20,Normal
+SKU014,Smartphone Model X,Electronics,8,5.0,20,10,35,Normal
+SKU015,Wireless Mouse,Electronics,55,1.5,15,5,15,Normal
+SKU016,USB-C Cable,Electronics,140,8.0,10,15,45,Normal
+SKU017,Gaming Laptop,Electronics,40,0.5,45,2,10,Normal
+SKU018,4K Monitor,Electronics,25,1.2,30,5,15,Normal
+SKU019,Smart Watch,Electronics,0,4.0,15,10,25,High
+SKU020,Bluetooth Speaker,Electronics,18,3.5,20,8,25,Normal
+SKU021,Wool Scarf,Apparel,8,1.5,15,5,15,High
+SKU022,Leather Gloves,Apparel,5,0.8,25,3,10,High
+SKU023,Fresh Avocados,Grocery,15,30.0,3,15,60,Normal
+SKU024,Almond Milk,Grocery,35,12.0,5,10,35,Normal
+SKU025,Protein Bars,Grocery,110,6.0,8,15,40,Normal
+SKU026,Bottled Water,Grocery,300,45.0,2,30,100,High
+SKU027,Sunscreen,Grocery,10,2.0,5,10,20,High
+SKU028,External Hard Drive,Electronics,4,1.8,25,5,15,Normal
+SKU029,Webcam,Electronics,80,1.2,15,4,12,Normal
+SKU030,Mechanical Keyboard,Electronics,3,0.9,30,3,10,Normal
+SKU031,Yoga Mat,Apparel,40,2.5,12,8,25,Normal
+SKU032,Gym Shorts,Apparel,25,4.0,10,12,35,High
+SKU033,Water Bottle,Apparel,85,5.5,8,15,45,Normal
+SKU034,Energy Drink Case,Grocery,15,,5,10,30,Normal
+SKU035,Snack Mix,Grocery,22,,7,8,25,Normal
